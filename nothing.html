@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Experiment 6 - Mouse Events</title>
+</head>
+
+<body>
+
+<h2>Mouse Events Demo</h2>
+
+<button
+  onmouseover="showMsg()"
+  onmouseout="hideMsg()">
+  Move Mouse Here
+</button>
+
+<p id="msg"></p>
+
+<script>
+function showMsg() {
+  document.getElementById("msg").innerHTML =
+    "Mouse is over the button";
+}
+
+function hideMsg() {
+  document.getElementById("msg").innerHTML =
+    "Mouse is out of the button";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login Page</title>
+</head>
+<style>
+body {
+font-family: cursive;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+margin: 0;
+background-color: #fcd9ef;
+}
+.box {
+background: #ffebf7;
+padding: 40px;
+border-radius: 20%;
+}
+input {
+width: 100%;
+padding: 10px;
+margin:10px;
+font-size: 20px;
+}
+button {
+width: 100%;
+padding: 20px;
+font-size: 20px;
+background: #fc30af;
+color: white;
+border-radius: 10%;
+cursor: pointer;
+}
+</style>
+<body>
+
+<div class="box">
+<h2>Login</h2>
+<input type="text" id="usn" placeholder="Enter Username" required>
+<input type="text" id="pswd" placeholder="Enter Password" required>
+<button 
+onclick="checkLogin()">Login
+</button>
+</div>
+
+
+<script>
+function checkLogin() {
+const usn = document.getElementById("usn").value;
+const pswd = document.getElementById("pswd").value;
+const realpswd = "9009230638";
+
+if (pswd === realpswd) {
+window.open("index.html")
+}
+else {
+alert("Incorrect Password");
+}
+}
+</script>
+</body>
+</html>
+

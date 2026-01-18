@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Name Form</title>
+</head>
+<style>
+body {
+font-family: cursive;
+padding: 30px;
+background: #fce1ea;
+}
+label {
+display: block;
+margin-top: 15px;
+font-weight: bold;
+}
+input[type="text"] {
+width: 300px;
+padding: 10px;
+margin-top:5px;
+background: #fce1ea;
+border: 2px solic #ccc;
+}
+button {
+margin-top: 20px;
+padding: 10px 20px;
+font-size: 16px;
+}
+</style>
+<body>
+<h2>Enter Your Name</h2>
+<form>
+  First Name:
+  <input type="text" id="fname" readonly><br><br>
+
+  Last Name:
+  <input type="text" id="lname" readonly><br><br>
+
+  <button type="button" onclick="getName()">Enter Name</button>
+</form>
+
+<script>
+function getName() {
+  document.getElementById("fname").value =
+    prompt("Enter First Name");
+
+  document.getElementById("lname").value =
+    prompt("Enter Last Name");
+}
+</script></body>
+</html>
+
+
+
+
+
+
+
+
+
